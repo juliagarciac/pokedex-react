@@ -1,0 +1,125 @@
+.card {
+  background: linear-gradient(135deg, #16213e, #1a2040);
+  border: 1px solid rgb(255 255 255 / 8%);
+  border-radius: 16px;
+  padding: 0.8rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 80px;
+  height: 80px;
+  background: rgb(255 255 255 / 3%);
+  border-radius: 50%;
+}
+
+.pokemon-card-button {
+  width: 100%;
+  border: 1px solid transparent;
+  cursor: pointer;
+  color: inherit;
+}
+
+.pokemon-card-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgb(0 0 0 / 35%);
+}
+
+.card-number {
+  color: #8187aa;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.card-img {
+  width: 90px;
+  height: 90px;
+  display: block;
+  margin: 0.2rem auto 0.4rem;
+  object-fit: contain;
+}
+
+.card-name {
+  color: #fff;
+  font-size: 14px;
+  margin: 0 0 0.45rem;
+  font-weight: 800;
+}
+
+.types {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.type-badge {
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 10px;
+  color: #111;
+  font-weight: 700;
+}
+
+.type-fire {
+  background: var(--type-fire);
+}
+.type-water {
+  background: var(--type-water);
+}
+.type-grass {
+  background: var(--type-grass);
+}
+.type-electric {
+  background: var(--type-electric);
+}
+.type-poison {
+  background: var(--type-poison);
+}
+.type-psychic {
+  background: var(--type-psychic);
+}
+.type-ice {
+  background: var(--type-ice);
+}
+.type-dragon {
+  background: var(--type-dragon);
+}
+.type-dark {
+  background: var(--type-dark);
+}
+.type-fighting {
+  background: var(--type-fighting);
+}
+.type-rock {
+  background: var(--type-rock);
+}
+.type-ghost {
+  background: var(--type-ghost);
+}
+.type-normal {
+  background: var(--type-normal);
+}
+.type-flying {
+  background: var(--type-flying);
+}
+.type-bug {
+  background: var(--type-bug);
+}
+.type-steel {
+  background: var(--type-steel);
+}
+.type-ground {
+  background: var(--type-ground);
+}
+.type-fairy {
+  background: var(--type-fairy);
+}
